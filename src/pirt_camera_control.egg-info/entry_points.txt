@@ -1,0 +1,2 @@
+[console_scripts]
+pirt-camera-control = pirt_camera_control:main

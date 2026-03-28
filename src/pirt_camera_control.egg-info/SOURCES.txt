@@ -1,0 +1,8 @@
+README.md
+setup.py
+src/pirt_camera_control/__init__.py
+src/pirt_camera_control.egg-info/PKG-INFO
+src/pirt_camera_control.egg-info/SOURCES.txt
+src/pirt_camera_control.egg-info/dependency_links.txt
+src/pirt_camera_control.egg-info/entry_points.txt
+src/pirt_camera_control.egg-info/top_level.txt
